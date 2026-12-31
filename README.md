@@ -123,14 +123,9 @@
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 7: AUTOMATED CONTRIBUTION VISUALS (ENABLE AFTER FIRST RUN)      -->
-<!-- After pushing to GitHub:                                                -->
-<!-- 1. Repo Settings -> Actions -> General -> Read and write permissions    -->
-<!-- 2. Actions tab -> Run "Generate 3D Contribution City" & "Snake" once    -->
-<!-- 3. Uncomment the two blocks below!                                      -->
+<!-- SECTION 7: AUTOMATED CONTRIBUTION VISUALS (3D CITY + SNAKE)             -->
+<!-- Auto-updated by GitHub Actions daily (3D City) & every 12h (Snake).     -->
 <!-- ======================================================================= -->
-
-<!--
 <h2>◈ 3D Contribution City</h2>
 <div align="center">
   <img src="profile-3d-contrib/profile-night-view.svg?v=1" width="100%" alt="3D Night-View GitHub Contribution City" />
@@ -146,7 +141,8 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/imirsad75-mdir786/imirsad75-mdir786/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
--->
+
+<br/>
 
 <!-- ======================================================================= -->
 <!-- SECTION 8: CONNECT FOOTER                                               -->
