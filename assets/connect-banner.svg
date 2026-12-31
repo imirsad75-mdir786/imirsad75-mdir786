@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="148" viewBox="0 0 1040 148" fill="none">
+  <defs>
+    <linearGradient id="cf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="50%" stop-color="#0a162c"/>
+      <stop offset="100%" stop-color="#0f1228"/>
+    </linearGradient>
+    <linearGradient id="cf-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cf-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#2dd4bf;#a78bfa;#38bdf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2dd4bf">
+        <animate attributeName="stop-color" values="#2dd4bf;#a78bfa;#38bdf8;#2dd4bf" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <pattern id="cf-dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#38bdf8" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <style>
+    .cf-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .cf-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <rect width="1040" height="148" rx="20" fill="url(#cf-bg)"/>
+  <rect width="1040" height="148" rx="20" fill="url(#cf-dots)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="146.5" rx="19.25" stroke="url(#cf-border)" stroke-width="1.5"/>
+
+  <text x="520" y="42" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700" class="cf-mono" letter-spacing="2">LET'S CONNECT &amp; COLLABORATE</text>
+  <text x="520" y="82" text-anchor="middle" fill="url(#cf-title)" font-size="28" font-weight="900" class="cf-sans">Ready to Build Automated Cloud Infrastructure</text>
+  <text x="520" y="110" text-anchor="middle" fill="#94a3b8" font-size="13" class="cf-sans">Open to Azure Cloud, Terraform IaC, CI/CD automation, and DevSecOps collaborations.</text>
+  <rect x="420" y="124" width="200" height="3" rx="1.5" fill="url(#cf-title)"/>
+</svg>

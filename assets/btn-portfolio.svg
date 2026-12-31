@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="44" viewBox="0 0 196 44" fill="none">
+  <rect width="196" height="44" rx="10" fill="#071b30" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.4"/>
+  <circle cx="24" cy="22" r="5" fill="#10b981"/>
+  <text x="40" y="27" fill="#e0f2fe" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="700">Live Portfolio ↗</text>
+</svg>

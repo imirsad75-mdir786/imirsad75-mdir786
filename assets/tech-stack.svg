@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390" fill="none">
+  <defs>
+    <linearGradient id="ts-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#091225"/>
+    </linearGradient>
+    <linearGradient id="ts-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.6"/>
+    </linearGradient>
+    <pattern id="ts-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#8b5cf6" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .ts-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .ts-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes tsGlow { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+    .ts-glow1 { animation: tsGlow 2.8s ease-in-out infinite; }
+    .ts-glow2 { animation: tsGlow 2.8s ease-in-out 0.6s infinite; }
+    .ts-glow3 { animation: tsGlow 2.8s ease-in-out 1.2s infinite; }
+    .ts-glow4 { animation: tsGlow 2.8s ease-in-out 1.8s infinite; }
+    .ts-glow5 { animation: tsGlow 2.8s ease-in-out 2.2s infinite; }
+  </style>
+
+  <rect width="1040" height="390" rx="20" fill="url(#ts-bg)"/>
+  <rect width="1040" height="390" rx="20" fill="url(#ts-grid)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="388.5" rx="19.25" stroke="url(#ts-border)" stroke-width="1.5"/>
+
+  <text x="30" y="34" fill="#2dd4bf" font-size="11" font-weight="800" class="ts-mono" letter-spacing="1.4">02 // TECHNICAL ARSENAL &amp; ECOSYSTEM</text>
+  <text x="1010" y="34" text-anchor="end" fill="#64748b" font-size="10.5" class="ts-mono">5 CORE LAYERS · 31 TECHNOLOGIES</text>
+  <line x1="30" y1="46" x2="1010" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Row 1: Cloud & Networking -->
+  <g transform="translate(30, 62)">
+    <rect x="0" y="0" width="980" height="52" rx="12" fill="#081427" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="52" rx="3" fill="#38bdf8" class="ts-glow1"/>
+    <text x="22" y="23" fill="#38bdf8" font-size="10" font-weight="800" class="ts-mono" letter-spacing="0.8">CLOUD &amp; NETWORK</text>
+    <text x="22" y="39" fill="#64748b" font-size="10" class="ts-sans">Core platforms</text>
+
+    <g transform="translate(195, 11)">
+      <rect x="0" y="0" width="136" height="30" rx="8" fill="#0c2646" stroke="#0078D4" stroke-opacity="0.75"/>
+      <text x="68" y="19" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700" class="ts-sans">Microsoft Azure</text>
+
+      <rect x="148" y="0" width="118" height="30" rx="8" fill="#0e223d" stroke="#4285F4" stroke-opacity="0.65"/>
+      <text x="207" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">Google Cloud</text>
+
+      <rect x="278" y="0" width="108" height="30" rx="8" fill="#241914" stroke="#f38020" stroke-opacity="0.65"/>
+      <text x="332" y="19" text-anchor="middle" fill="#ffedd5" font-size="11.5" font-weight="700" class="ts-sans">Cloudflare</text>
+
+      <rect x="398" y="0" width="142" height="30" rx="8" fill="#0a243d" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="469" y="19" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="600" class="ts-sans">VNets · Subnets</text>
+
+      <rect x="552" y="0" width="106" height="30" rx="8" fill="#0a243d" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="605" y="19" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="600" class="ts-sans">NSG · Bastion</text>
+
+      <rect x="670" y="0" width="98" height="30" rx="8" fill="#0a243d" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="719" y="19" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="600" class="ts-sans">Key Vault</text>
+    </g>
+  </g>
+
+  <!-- Row 2: IaC & Automation -->
+  <g transform="translate(30, 124)">
+    <rect x="0" y="0" width="980" height="52" rx="12" fill="#0d1329" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="52" rx="3" fill="#8b5cf6" class="ts-glow2"/>
+    <text x="22" y="23" fill="#c4b5fd" font-size="10" font-weight="800" class="ts-mono" letter-spacing="0.8">IAC &amp; AUTOMATION</text>
+    <text x="22" y="39" fill="#64748b" font-size="10" class="ts-sans">Repeatable infra</text>
+
+    <g transform="translate(195, 11)">
+      <rect x="0" y="0" width="112" height="30" rx="8" fill="#1e1745" stroke="#8b5cf6" stroke-opacity="0.8"/>
+      <text x="56" y="19" text-anchor="middle" fill="#ede9fe" font-size="11.5" font-weight="700" class="ts-sans">Terraform</text>
+
+      <rect x="124" y="0" width="76" height="30" rx="8" fill="#191638" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="162" y="19" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="600" class="ts-sans">HCL</text>
+
+      <rect x="212" y="0" width="136" height="30" rx="8" fill="#191638" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="280" y="19" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="600" class="ts-sans">Child Modules</text>
+
+      <rect x="360" y="0" width="134" height="30" rx="8" fill="#191638" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="427" y="19" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="600" class="ts-sans">Nested Maps</text>
+
+      <rect x="506" y="0" width="122" height="30" rx="8" fill="#191638" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="567" y="19" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="600" class="ts-sans">Remote State</text>
+
+      <rect x="640" y="0" width="128" height="30" rx="8" fill="#191638" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <text x="704" y="19" text-anchor="middle" fill="#ddd6fe" font-size="11.5" font-weight="600" class="ts-sans">YAML Config</text>
+    </g>
+  </g>
+
+  <!-- Row 3: CI/CD & DevOps -->
+  <g transform="translate(30, 186)">
+    <rect x="0" y="0" width="980" height="52" rx="12" fill="#07191d" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="52" rx="3" fill="#2dd4bf" class="ts-glow3"/>
+    <text x="22" y="23" fill="#5eead4" font-size="10" font-weight="800" class="ts-mono" letter-spacing="0.8">CI / CD &amp; DEVOPS</text>
+    <text x="22" y="39" fill="#64748b" font-size="10" class="ts-sans">Delivery pipelines</text>
+
+    <g transform="translate(195, 11)">
+      <rect x="0" y="0" width="134" height="30" rx="8" fill="#0c2640" stroke="#2671E5" stroke-opacity="0.75"/>
+      <text x="67" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">GitHub Actions</text>
+
+      <rect x="146" y="0" width="126" height="30" rx="8" fill="#0c2640" stroke="#0078D4" stroke-opacity="0.7"/>
+      <text x="209" y="19" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700" class="ts-sans">Azure DevOps</text>
+
+      <rect x="284" y="0" width="98" height="30" rx="8" fill="#261816" stroke="#FC6D26" stroke-opacity="0.65"/>
+      <text x="333" y="19" text-anchor="middle" fill="#ffedd5" font-size="11.5" font-weight="700" class="ts-sans">GitLab CI</text>
+
+      <rect x="394" y="0" width="92" height="30" rx="8" fill="#22191c" stroke="#D24939" stroke-opacity="0.65"/>
+      <text x="440" y="19" text-anchor="middle" fill="#fee2e2" font-size="11.5" font-weight="700" class="ts-sans">Jenkins</text>
+
+      <rect x="498" y="0" width="76" height="30" rx="8" fill="#241914" stroke="#F05033" stroke-opacity="0.65"/>
+      <text x="536" y="19" text-anchor="middle" fill="#ffedd5" font-size="11.5" font-weight="700" class="ts-sans">Git</text>
+
+      <rect x="586" y="0" width="96" height="30" rx="8" fill="#131c2e" stroke="#94a3b8" stroke-opacity="0.5"/>
+      <text x="634" y="19" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="700" class="ts-sans">GitHub</text>
+
+      <rect x="694" y="0" width="74" height="30" rx="8" fill="#0d1e42" stroke="#2684FF" stroke-opacity="0.6"/>
+      <text x="731" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">Jira</text>
+    </g>
+  </g>
+
+  <!-- Row 4: Containers & Servers -->
+  <g transform="translate(30, 248)">
+    <rect x="0" y="0" width="980" height="52" rx="12" fill="#071915" stroke="#10b981" stroke-opacity="0.32" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="52" rx="3" fill="#10b981" class="ts-glow4"/>
+    <text x="22" y="23" fill="#6ee7b7" font-size="10" font-weight="800" class="ts-mono" letter-spacing="0.8">RUNTIME &amp; SERVERS</text>
+    <text x="22" y="39" fill="#64748b" font-size="10" class="ts-sans">Containers &amp; OS</text>
+
+    <g transform="translate(195, 11)">
+      <rect x="0" y="0" width="98" height="30" rx="8" fill="#0a2538" stroke="#0db7ed" stroke-opacity="0.7"/>
+      <text x="49" y="19" text-anchor="middle" fill="#cffafe" font-size="11.5" font-weight="700" class="ts-sans">Docker</text>
+
+      <rect x="110" y="0" width="122" height="30" rx="8" fill="#0d1f42" stroke="#326CE5" stroke-opacity="0.75"/>
+      <text x="171" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">Kubernetes</text>
+
+      <rect x="244" y="0" width="90" height="30" rx="8" fill="#211d11" stroke="#f59e0b" stroke-opacity="0.6"/>
+      <text x="289" y="19" text-anchor="middle" fill="#fef3c7" font-size="11.5" font-weight="700" class="ts-sans">Linux</text>
+
+      <rect x="346" y="0" width="96" height="30" rx="8" fill="#092418" stroke="#009639" stroke-opacity="0.7"/>
+      <text x="394" y="19" text-anchor="middle" fill="#d1fae5" font-size="11.5" font-weight="700" class="ts-sans">Nginx</text>
+
+      <rect x="454" y="0" width="96" height="30" rx="8" fill="#261419" stroke="#D42029" stroke-opacity="0.65"/>
+      <text x="502" y="19" text-anchor="middle" fill="#ffe4e6" font-size="11.5" font-weight="700" class="ts-sans">Apache</text>
+
+      <rect x="562" y="0" width="146" height="30" rx="8" fill="#171b24" stroke="#64748b" stroke-opacity="0.5"/>
+      <text x="635" y="19" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600" class="ts-sans">Windows Terminal</text>
+    </g>
+  </g>
+
+  <!-- Row 5: Languages & Data -->
+  <g transform="translate(30, 310)">
+    <rect x="0" y="0" width="980" height="52" rx="12" fill="#131424" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="0" y="0" width="6" height="52" rx="3" fill="#f59e0b" class="ts-glow5"/>
+    <text x="22" y="23" fill="#fcd34d" font-size="10" font-weight="800" class="ts-mono" letter-spacing="0.8">CODE &amp; DATABASES</text>
+    <text x="22" y="39" fill="#64748b" font-size="10" class="ts-sans">Web &amp; scripting</text>
+
+    <g transform="translate(195, 11)">
+      <rect x="0" y="0" width="98" height="30" rx="8" fill="#102138" stroke="#3776AB" stroke-opacity="0.75"/>
+      <text x="49" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">Python</text>
+
+      <rect x="110" y="0" width="112" height="30" rx="8" fill="#26230d" stroke="#F7DF1E" stroke-opacity="0.65"/>
+      <text x="166" y="19" text-anchor="middle" fill="#fef9c3" font-size="11.5" font-weight="700" class="ts-sans">JavaScript</text>
+
+      <rect x="234" y="0" width="112" height="30" rx="8" fill="#0c203a" stroke="#3178C6" stroke-opacity="0.7"/>
+      <text x="290" y="19" text-anchor="middle" fill="#dbeafe" font-size="11.5" font-weight="700" class="ts-sans">TypeScript</text>
+
+      <rect x="358" y="0" width="90" height="30" rx="8" fill="#261812" stroke="#E34F26" stroke-opacity="0.65"/>
+      <text x="403" y="19" text-anchor="middle" fill="#ffedd5" font-size="11.5" font-weight="700" class="ts-sans">HTML5</text>
+
+      <rect x="460" y="0" width="96" height="30" rx="8" fill="#0e2233" stroke="#4479A1" stroke-opacity="0.7"/>
+      <text x="508" y="19" text-anchor="middle" fill="#e0f2fe" font-size="11.5" font-weight="700" class="ts-sans">MySQL</text>
+
+      <rect x="568" y="0" width="108" height="30" rx="8" fill="#0c2416" stroke="#4ea94b" stroke-opacity="0.7"/>
+      <text x="622" y="19" text-anchor="middle" fill="#dcfce7" font-size="11.5" font-weight="700" class="ts-sans">MongoDB</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" fill="none">
+  <defs>
+    <linearGradient id="hr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="50%" stop-color="#081224"/>
+      <stop offset="100%" stop-color="#060d1b"/>
+    </linearGradient>
+
+    <linearGradient id="hr-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="hr-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc">
+        <animate attributeName="stop-color" values="#38bdf8;#2dd4bf;#a78bfa;#38bdf8" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#2dd4bf;#a78bfa;#38bdf8;#2dd4bf" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2dd4bf">
+        <animate attributeName="stop-color" values="#a78bfa;#38bdf8;#2dd4bf;#a78bfa" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="hr-bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="hr-panel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1529" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#060c18" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <radialGradient id="hr-glow-blue" cx="15%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hr-glow-violet" cx="88%" cy="75%" r="42%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="hr-grid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <pattern id="hr-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#2dd4bf" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .hr-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .hr-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes hrPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes hrFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    @keyframes hrFlowRev {
+      to { stroke-dashoffset: 28; }
+    }
+    @keyframes hrFloatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes hrFloatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes hrBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .hr-pulse { animation: hrPulse 2s ease-in-out infinite; }
+    .hr-flow { stroke-dasharray: 6 8; animation: hrFlow 1.6s linear infinite; }
+    .hr-flow-rev { stroke-dasharray: 5 9; animation: hrFlowRev 2.2s linear infinite; }
+    .hr-float-a { animation: hrFloatA 5s ease-in-out infinite; }
+    .hr-float-b { animation: hrFloatB 6s ease-in-out infinite; }
+    .hr-cursor { animation: hrBlink 1s step-end infinite; }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect width="1040" height="360" rx="22" fill="url(#hr-bg)"/>
+  <rect width="1040" height="360" rx="22" fill="url(#hr-grid)"/>
+  <rect width="1040" height="360" rx="22" fill="url(#hr-glow-blue)"/>
+  <rect width="1040" height="360" rx="22" fill="url(#hr-glow-violet)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="358.5" rx="21.25" stroke="url(#hr-border)" stroke-width="1.5"/>
+
+  <!-- Top Accent Strip -->
+  <rect x="34" y="0" width="240" height="3" rx="1.5" fill="url(#hr-bar-grad)"/>
+
+  <!-- Top Command Bar -->
+  <g transform="translate(38, 28)">
+    <!-- Window Dots -->
+    <circle cx="8" cy="10" r="4.5" fill="#ef4444" fill-opacity="0.85"/>
+    <circle cx="24" cy="10" r="4.5" fill="#f59e0b" fill-opacity="0.85"/>
+    <circle cx="40" cy="10" r="4.5" fill="#10b981" fill-opacity="0.85"/>
+    <text x="60" y="14" fill="#64748b" font-size="11" class="hr-mono">azure-cloud-command-center :: ~/imirsad75-mdir786</text>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(722, -4)">
+      <rect x="0" y="0" width="242" height="28" rx="14" fill="#06221c" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4.5" fill="#10b981" class="hr-pulse"/>
+      <text x="29" y="18" fill="#6ee7b7" font-size="10.5" font-weight="700" class="hr-mono" letter-spacing="0.6">OPEN TO COLLABORATE · ONLINE</text>
+    </g>
+  </g>
+
+  <!-- Subtle Divider -->
+  <line x1="38" y1="62" x2="1002" y2="62" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- LEFT: Hero Identity -->
+  <g transform="translate(42, 88)">
+    <!-- Role Chip -->
+    <rect x="0" y="0" width="276" height="26" rx="13" fill="#0c2542" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.5" fill="#38bdf8"/>
+    <text x="27" y="17" fill="#bae6fd" font-size="10.5" font-weight="700" class="hr-mono" letter-spacing="0.8">DEVOPS INSIDER · CLOUD &amp; IAC</text>
+
+    <!-- Main Name -->
+    <text x="0" y="92" fill="url(#hr-name-grad)" font-size="58" font-weight="900" class="hr-sans" letter-spacing="1.5">MD IRSAD</text>
+
+    <!-- Title -->
+    <text x="2" y="128" fill="#e2e8f0" font-size="22" font-weight="600" class="hr-sans">Azure Cloud &amp; DevOps Engineer</text>
+
+    <!-- Tagline -->
+    <text x="2" y="156" fill="#94a3b8" font-size="13.5" class="hr-sans">Turning manual cloud infrastructure into automated, reusable,</text>
+    <text x="2" y="175" fill="#94a3b8" font-size="13.5" class="hr-sans">production-ready Terraform deployments &amp; CI/CD workflows.</text>
+
+    <!-- Animated Progress Accent Line -->
+    <rect x="2" y="191" width="380" height="3" rx="1.5" fill="#1e293b"/>
+    <rect x="2" y="191" width="160" height="3" rx="1.5" fill="url(#hr-bar-grad)">
+      <animate attributeName="x" values="2;222;2" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Mini Terminal Prompt -->
+    <g transform="translate(0, 208)">
+      <rect x="0" y="0" width="490" height="38" rx="10" fill="#060d1b" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="23" fill="#2dd4bf" font-size="12" font-weight="700" class="hr-mono">$</text>
+      <text x="28" y="23" fill="#e2e8f0" font-size="11.5" class="hr-mono">terraform apply -auto-approve</text>
+      <text x="242" y="23" fill="#10b981" font-size="11.5" font-weight="700" class="hr-mono">✓ Apply complete! Infra live</text>
+      <rect x="448" y="13" width="7" height="14" rx="1" fill="#38bdf8" class="hr-cursor"/>
+    </g>
+  </g>
+
+  <!-- RIGHT: Animated Azure Cloud Topology Card -->
+  <g transform="translate(566, 84)">
+    <rect x="0" y="0" width="436" height="248" rx="16" fill="url(#hr-panel-bg)" stroke="#1e3a5f" stroke-width="1.2"/>
+    <rect x="0" y="0" width="436" height="248" rx="16" fill="url(#hr-dots)"/>
+
+    <!-- Card Header -->
+    <text x="18" y="24" fill="#38bdf8" font-size="10" font-weight="700" class="hr-mono" letter-spacing="1">LIVE INFRASTRUCTURE TOPOLOGY</text>
+    <circle cx="404" cy="20" r="3.5" fill="#10b981" class="hr-pulse"/>
+    <text x="413" y="23" fill="#6ee7b7" font-size="9" font-weight="700" class="hr-mono">OK</text>
+    <line x1="18" y1="34" x2="418" y2="34" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Topology Connectors -->
+    <path d="M 110 82 L 168 82" stroke="#38bdf8" stroke-width="2" class="hr-flow"/>
+    <path d="M 268 82 L 326 82" stroke="#2dd4bf" stroke-width="2" class="hr-flow"/>
+    <path d="M 218 108 L 218 142" stroke="#8b5cf6" stroke-width="2" class="hr-flow"/>
+    <path d="M 218 142 L 106 142 L 106 156" stroke="#38bdf8" stroke-width="1.8" class="hr-flow"/>
+    <path d="M 218 142 L 330 142 L 330 156" stroke="#10b981" stroke-width="1.8" class="hr-flow-rev"/>
+
+    <!-- Node 1: Git / Code -->
+    <g class="hr-float-a">
+      <rect x="20" y="56" width="90" height="52" rx="10" fill="#0d1b33" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2"/>
+      <text x="65" y="79" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700" class="hr-mono">GIT / HCL</text>
+      <text x="65" y="96" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="hr-sans">Modules</text>
+    </g>
+
+    <!-- Node 2: CI/CD -->
+    <g>
+      <rect x="168" y="56" width="100" height="52" rx="10" fill="#131936" stroke="#8b5cf6" stroke-opacity="0.8" stroke-width="1.2"/>
+      <text x="218" y="79" text-anchor="middle" fill="#c4b5fd" font-size="10.5" font-weight="700" class="hr-mono">CI / CD</text>
+      <text x="218" y="96" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="hr-sans">Plan &amp; Check</text>
+    </g>
+
+    <!-- Node 3: Terraform -->
+    <g class="hr-float-b">
+      <rect x="326" y="56" width="90" height="52" rx="10" fill="#0a242c" stroke="#2dd4bf" stroke-opacity="0.8" stroke-width="1.2"/>
+      <text x="371" y="79" text-anchor="middle" fill="#5eead4" font-size="10.5" font-weight="700" class="hr-mono">TERRAFORM</text>
+      <text x="371" y="96" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="hr-sans">IaC State</text>
+    </g>
+
+    <!-- Node 4: Azure Hub/Spoke -->
+    <g>
+      <rect x="28" y="156" width="156" height="44" rx="10" fill="#08203c" stroke="#0078D4" stroke-opacity="0.9" stroke-width="1.2"/>
+      <text x="106" y="175" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700" class="hr-mono">AZURE LANDING ZONE</text>
+      <text x="106" y="191" text-anchor="middle" fill="#94a3b8" font-size="9.2" class="hr-sans">VNet · Subnets · NSG · VM</text>
+    </g>
+
+    <!-- Node 5: Security & Containers -->
+    <g>
+      <rect x="252" y="156" width="156" height="44" rx="10" fill="#08261f" stroke="#10b981" stroke-opacity="0.8" stroke-width="1.2"/>
+      <text x="330" y="175" text-anchor="middle" fill="#6ee7b7" font-size="10.5" font-weight="700" class="hr-mono">SECURE &amp; SCALE</text>
+      <text x="330" y="191" text-anchor="middle" fill="#94a3b8" font-size="9.2" class="hr-sans">Bastion · Docker · K8s</text>
+    </g>
+
+    <!-- Animated Signal Dot traveling top pipeline -->
+    <circle cy="82" r="3.5" fill="#38bdf8">
+      <animate attributeName="cx" values="110;168;268;326" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Bottom Env Status Bar -->
+    <g transform="translate(18, 212)">
+      <rect x="0" y="0" width="90" height="22" rx="6" fill="#0c2038" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <circle cx="12" cy="11" r="2.8" fill="#10b981"/>
+      <text x="22" y="14.5" fill="#cbd5e1" font-size="9.5" font-weight="700" class="hr-mono">DEV: READY</text>
+
+      <rect x="102" y="0" width="84" height="22" rx="6" fill="#161b36" stroke="#8b5cf6" stroke-opacity="0.35"/>
+      <circle cx="114" cy="11" r="2.8" fill="#f59e0b"/>
+      <text x="124" y="14.5" fill="#cbd5e1" font-size="9.5" font-weight="700" class="hr-mono">QA: READY</text>
+
+      <rect x="198" y="0" width="94" height="22" rx="6" fill="#082420" stroke="#10b981" stroke-opacity="0.45"/>
+      <circle cx="210" cy="11" r="2.8" fill="#10b981" class="hr-pulse"/>
+      <text x="220" y="14.5" fill="#a7f3d0" font-size="9.5" font-weight="700" class="hr-mono">PROD: LIVE</text>
+
+      <text x="400" y="14.5" text-anchor="end" fill="#64748b" font-size="9.5" class="hr-mono">HCL · YAML · SH</text>
+    </g>
+  </g>
+
+  <!-- Subtle Bottom Caption -->
+  <text x="42" y="345" fill="#64748b" font-size="10" class="hr-mono" letter-spacing="0.8">IMIRSAD75-MDIR786.GITHUB.IO  •  AUTOMATED CLOUD INFRASTRUCTURE</text>
+  <text x="1002" y="345" text-anchor="end" fill="#64748b" font-size="10" class="hr-mono" letter-spacing="0.8">AZURE · TERRAFORM · K8S · CI/CD</text>
+</svg>

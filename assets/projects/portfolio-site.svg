@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="205" viewBox="0 0 1040 205" fill="none">
+  <defs>
+    <linearGradient id="p5-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#081b2a"/>
+    </linearGradient>
+    <linearGradient id="p5-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .p5-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .p5-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes p5Pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .p5-pulse { animation: p5Pulse 2s ease-in-out infinite; }
+  </style>
+
+  <rect width="1040" height="205" rx="18" fill="url(#p5-bg)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="203.5" rx="17.25" stroke="url(#p5-border)" stroke-width="1.5"/>
+
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="128" height="24" rx="12" fill="#07261e" stroke="#10b981" stroke-opacity="0.65"/>
+    <circle cx="15" cy="12" r="3.2" fill="#10b981" class="p5-pulse"/>
+    <text x="71" y="16" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="800" class="p5-mono">LIVE WEBSITE</text>
+    <text x="142" y="16" fill="#64748b" font-size="11" class="p5-mono">imirsad75-mdir786.github.io</text>
+
+    <text x="0" y="54" fill="#f8fafc" font-size="22" font-weight="800" class="p5-sans">Personal Cloud &amp; DevOps Portfolio</text>
+
+    <text x="0" y="82" fill="#94a3b8" font-size="12.5" class="p5-sans">Clean dark-mode portfolio website deployed on GitHub Pages</text>
+    <text x="0" y="100" fill="#94a3b8" font-size="12.5" class="p5-sans">showcasing Azure Cloud skills, Terraform projects &amp; contact links.</text>
+
+    <g transform="translate(0, 124)">
+      <rect x="0" y="0" width="112" height="26" rx="7" fill="#07221b" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="56" y="17" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="600" class="p5-sans">GitHub Pages</text>
+
+      <rect x="120" y="0" width="84" height="26" rx="7" fill="#261812" stroke="#E34F26" stroke-opacity="0.5"/>
+      <text x="162" y="17" text-anchor="middle" fill="#ffedd5" font-size="11" font-weight="600" class="p5-sans">HTML5</text>
+
+      <rect x="212" y="0" width="114" height="26" rx="7" fill="#0d192e" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="269" y="17" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600" class="p5-sans">Responsive UI</text>
+    </g>
+  </g>
+
+  <!-- Right Browser Preview Frame -->
+  <g transform="translate(556, 22)">
+    <rect x="0" y="0" width="458" height="161" rx="13" fill="#060d1b" stroke="#1e3a5f" stroke-width="1.2"/>
+    <rect x="0" y="0" width="458" height="28" rx="13" fill="#0b1529"/>
+    <rect x="0" y="14" width="458" height="14" fill="#0b1529"/>
+    <circle cx="16" cy="14" r="3.8" fill="#ef4444" fill-opacity="0.8"/>
+    <circle cx="30" cy="14" r="3.8" fill="#f59e0b" fill-opacity="0.8"/>
+    <circle cx="44" cy="14" r="3.8" fill="#10b981" fill-opacity="0.8"/>
+    <rect x="64" y="6" width="276" height="16" rx="5" fill="#060d1b"/>
+    <text x="202" y="17.5" text-anchor="middle" fill="#7dd3fc" font-size="9.5" class="p5-mono">https://imirsad75-mdir786.github.io/</text>
+    <text x="442" y="18" text-anchor="end" fill="#6ee7b7" font-size="9" font-weight="700" class="p5-mono">VISIT →</text>
+
+    <!-- Mock Hero -->
+    <rect x="20" y="42" width="418" height="58" rx="9" fill="#0b2442" stroke="#38bdf8" stroke-opacity="0.3"/>
+    <text x="229" y="68" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="800" class="p5-sans">MD IRSAD</text>
+    <text x="229" y="87" text-anchor="middle" fill="#7dd3fc" font-size="10.5" class="p5-mono">Azure Cloud &amp; DevOps Engineer</text>
+
+    <!-- Mock Cards -->
+    <rect x="20" y="110" width="130" height="36" rx="7" fill="#0b1529" stroke="#1e293b"/>
+    <text x="85" y="132" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p5-sans">Landing Zone</text>
+    <rect x="164" y="110" width="130" height="36" rx="7" fill="#0b1529" stroke="#1e293b"/>
+    <text x="229" y="132" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p5-sans">Terraform IaC</text>
+    <rect x="308" y="110" width="130" height="36" rx="7" fill="#0b1529" stroke="#1e293b"/>
+    <text x="373" y="132" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p5-sans">CI/CD Workflows</text>
+  </g>
+</svg>

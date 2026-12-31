@@ -1,32 +1,176 @@
-<p align="center">
-  <a href="https://imirsad75-mdir786.github.io/">
-    <img src="assets/header.svg" alt="MD IRSAD - Azure Cloud and DevOps" width="100%">
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://imirsad75-mdir786.github.io/">
-    🌐 VISIT MY PORTFOLIO WEBSITE
-  </a>
-</p>
+<!-- ======================================================================= -->
+<!-- SECTION 1: ANIMATED AZURE CLOUD COMMAND CENTER HERO                     -->
+<!-- ======================================================================= -->
+<a href="https://imirsad75-mdir786.github.io/">
+  <img src="assets/hero.svg?v=1" width="100%" alt="MD Irsad — Azure Cloud &amp; DevOps Engineer" />
+</a>
 
----
-# 💫 About Me:
-🔭 Currently Working On<br>Automating Azure Infrastructure using Terraform and building reusable Infrastructure as Code (IaC) modules.<br><br>👯 Looking to Collaborate On<br>Azure Cloud, Terraform, GitHub Actions, and Azure DevOps CI/CD projects.<br><br>🤝 Looking for Help With<br>Cloud architecture, DevSecOps practices, and advanced infrastructure automation.<br><br>🌱 Currently Learning<br>Google Cloud Platform (GCP), Azure networking, and DevSecOps tools.<br><br>💬 Ask Me About<br>Microsoft Azure, Terraform, Git, GitHub, Azure DevOps Pipelines, and Infrastructure as Code.<br><br>⚡ Fun Fact<br>I enjoy turning manual cloud infrastructure tasks into automated, repeatable deployments.
+<br/><br/>
 
+<a href="https://imirsad75-mdir786.github.io/">
+  <img src="assets/btn-portfolio.svg?v=1" alt="Live Portfolio" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mdir786/">
+  <img src="assets/btn-linkedin.svg?v=1" alt="LinkedIn Profile" />
+</a>
+&nbsp;
+<a href="mailto:imirsad75@gmail.com">
+  <img src="assets/btn-email.svg?v=1" alt="Email imirsad75@gmail.com" />
+</a>
+&nbsp;
+<a href="https://github.com/imirsad75-mdir786">
+  <img src="assets/btn-github.svg?v=1" alt="GitHub Profile" />
+</a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mdir786) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:imirsad75@gmail.com) 
+<br/>
 
-# 💻 Tech Stack:
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=imirsad75-mdir786&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=imirsad75-mdir786&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=imirsad75-mdir786&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://komarev.com/ghpvc/?username=imirsad75-mdir786&style=flat-square&color=0078D4&label=PROFILE+VIEWS" alt="Profile Views" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=imirsad75-mdir786&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/><br/>
 
----
-[![](https://komarev.com/ghpvc/?username=imirsad75-mdir786&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- ======================================================================= -->
+<!-- SECTION 2: ENGINEER PROFILE & CORE FOCUS                                -->
+<!-- ======================================================================= -->
+<img src="assets/about-focus.svg?v=1" width="100%" alt="About MD Irsad and Core Focus" />
+
+<br/><br/>
+
+<!-- ======================================================================= -->
+<!-- SECTION 3: TECHNICAL ARSENAL & ECOSYSTEM                                -->
+<!-- ======================================================================= -->
+<img src="assets/tech-stack.svg?v=1" width="100%" alt="Technical Arsenal and Ecosystem" />
+
+<br/><br/>
+
+<!-- ======================================================================= -->
+<!-- SECTION 4: INFRASTRUCTURE DELIVERY LIFECYCLE                            -->
+<!-- ======================================================================= -->
+<img src="assets/devops-workflow.svg?v=1" width="100%" alt="Automated Infrastructure Delivery Lifecycle" />
+
+</div>
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- SECTION 5: FEATURED AZURE & TERRAFORM PROJECTS                          -->
+<!-- ======================================================================= -->
+<h2>◈ Featured Cloud &amp; Terraform Projects</h2>
+
+<div align="center">
+
+<a href="https://github.com/imirsad75-mdir786/extrone_infra">
+  <img src="assets/projects/extrone-infra.svg?v=1" width="100%" alt="Project 01: Multi-Environment Azure Infra (extrone_infra)" />
+</a>
+
+<br/>
+
+<a href="https://github.com/imirsad75-mdir786/azure-dynamic-landingzone-terraform">
+  <img src="assets/projects/dynamic-landing-zone.svg?v=1" width="100%" alt="Project 02: Dynamic Zero-Hardcode Azure Landing Zone" />
+</a>
+
+<br/>
+
+<a href="https://github.com/imirsad75-mdir786/nexops-tech-landing-zone">
+  <img src="assets/projects/nexops-landing-zone.svg?v=1" width="100%" alt="Project 03: NexOps Tech Azure Landing Zone" />
+</a>
+
+<br/>
+
+<a href="https://github.com/imirsad75-mdir786/terraform-monolithic-landing-zone">
+  <img src="assets/projects/monolithic-landing-zone.svg?v=1" width="100%" alt="Project 04: Monolithic Azure Landing Zone with Bastion" />
+</a>
+
+<br/>
+
+<a href="https://imirsad75-mdir786.github.io/">
+  <img src="assets/projects/portfolio-site.svg?v=1" width="100%" alt="Personal Cloud and DevOps Portfolio Website" />
+</a>
+
+</div>
+
+<br/>
+
+| Project | Architecture Focus | Key Terraform &amp; Azure Concepts | Link |
+| :--- | :--- | :--- | :--- |
+| **Multi-Env Azure Infra** | Separated `dev`, `qa`, `prod` environments | 7 reusable modules, `for_each`, scoped `.tfvars` | [extrone_infra](https://github.com/imirsad75-mdir786/extrone_infra) |
+| **Dynamic Landing Zone** | Zero-hardcoding Parent/Child modules | `lookup()` defaults, module outputs, `depends_on` | [azure-dynamic-landingzone-terraform](https://github.com/imirsad75-mdir786/azure-dynamic-landingzone-terraform) |
+| **NexOps Landing Zone** | Dual-environment Hub-and-Spoke | Nested maps, isolated subnets, tagging governance | [nexops-tech-landing-zone](https://github.com/imirsad75-mdir786/nexops-tech-landing-zone) |
+| **Monolithic Landing Zone** | Single-state infra + secure VM access | Custom modules, data blocks, **Azure Bastion** | [terraform-monolithic-landing-zone](https://github.com/imirsad75-mdir786/terraform-monolithic-landing-zone) |
+| **Portfolio Website** | Personal Cloud &amp; DevOps showcase | GitHub Pages, HTML5, responsive dark UI | [imirsad75-mdir786.github.io](https://imirsad75-mdir786.github.io/) |
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- SECTION 6: LIVE GITHUB ANALYTICS                                        -->
+<!-- ======================================================================= -->
+<h2>◈ GitHub Analytics</h2>
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.shion.dev/api?username=imirsad75-mdir786&show_icons=true&hide_border=true&bg_color=050a14&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1&ring_color=38bdf8" alt="MD Irsad GitHub Stats" />
+&nbsp;
+<img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=imirsad75-mdir786&layout=compact&hide_border=true&bg_color=050a14&title_color=38bdf8&text_color=cbd5e1" alt="MD Irsad Top Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=imirsad75-mdir786&hide_border=true&background=050a14&ring=38bdf8&fire=2dd4bf&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b&currStreakNum=f8fafc&sideNums=f8fafc&stroke=1e293b" alt="MD Irsad GitHub Streak" />
+
+</div>
+
+<br/>
+
+<!-- ======================================================================= -->
+<!-- SECTION 7: AUTOMATED CONTRIBUTION VISUALS (ENABLE AFTER FIRST RUN)      -->
+<!-- After pushing to GitHub:                                                -->
+<!-- 1. Repo Settings -> Actions -> General -> Read and write permissions    -->
+<!-- 2. Actions tab -> Run "Generate 3D Contribution City" & "Snake" once    -->
+<!-- 3. Uncomment the two blocks below!                                      -->
+<!-- ======================================================================= -->
+
+<!--
+<h2>◈ 3D Contribution City</h2>
+<div align="center">
+  <img src="profile-3d-contrib/profile-night-view.svg?v=1" width="100%" alt="3D Night-View GitHub Contribution City" />
+</div>
+
+<br/>
+
+<h2>◈ Contribution Snake</h2>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imirsad75-mdir786/imirsad75-mdir786/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imirsad75-mdir786/imirsad75-mdir786/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/imirsad75-mdir786/imirsad75-mdir786/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+-->
+
+<!-- ======================================================================= -->
+<!-- SECTION 8: CONNECT FOOTER                                               -->
+<!-- ======================================================================= -->
+<div align="center">
+
+<img src="assets/connect-banner.svg?v=1" width="100%" alt="Let's Connect and Collaborate" />
+
+<br/><br/>
+
+<a href="https://imirsad75-mdir786.github.io/">
+  <img src="assets/btn-portfolio.svg?v=1" alt="Live Portfolio" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mdir786/">
+  <img src="assets/btn-linkedin.svg?v=1" alt="LinkedIn Profile" />
+</a>
+&nbsp;
+<a href="mailto:imirsad75@gmail.com">
+  <img src="assets/btn-email.svg?v=1" alt="Email imirsad75@gmail.com" />
+</a>
+&nbsp;
+<a href="https://github.com/imirsad75-mdir786">
+  <img src="assets/btn-github.svg?v=1" alt="GitHub Profile" />
+</a>
+
+</div>

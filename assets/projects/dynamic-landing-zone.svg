@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="225" viewBox="0 0 1040 225" fill="none">
+  <defs>
+    <linearGradient id="p2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#0d1229"/>
+    </linearGradient>
+    <linearGradient id="p2-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.42"/>
+    </linearGradient>
+    <pattern id="p2-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#8b5cf6" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <style>
+    .p2-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .p2-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes p2Flow { to { stroke-dashoffset: -24; } }
+    .p2-flow { stroke-dasharray: 5 7; animation: p2Flow 1.7s linear infinite; }
+  </style>
+
+  <rect width="1040" height="225" rx="18" fill="url(#p2-bg)"/>
+  <rect width="1040" height="225" rx="18" fill="url(#p2-dots)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="223.5" rx="17.25" stroke="url(#p2-border)" stroke-width="1.5"/>
+
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="108" height="24" rx="12" fill="#1d1642" stroke="#8b5cf6" stroke-opacity="0.65"/>
+    <text x="54" y="16" text-anchor="middle" fill="#c4b5fd" font-size="10" font-weight="800" class="p2-mono">PROJECT 02</text>
+    <text x="120" y="16" fill="#64748b" font-size="11" class="p2-mono">azure-dynamic-landingzone-terraform</text>
+
+    <text x="0" y="54" fill="#f8fafc" font-size="22" font-weight="800" class="p2-sans">Dynamic Zero-Hardcode Landing Zone</text>
+
+    <text x="0" y="82" fill="#94a3b8" font-size="12.5" class="p2-sans">Data-driven Parent/Child Terraform modules with fail-safe lookup()</text>
+    <text x="0" y="100" fill="#94a3b8" font-size="12.5" class="p2-sans">defaults, dynamic outputs replacing data blocks, and explicit</text>
+    <text x="0" y="118" fill="#94a3b8" font-size="12.5" class="p2-sans">depends_on ordering for reliable Ubuntu VM &amp; network deployment.</text>
+
+    <g transform="translate(0, 142)">
+      <rect x="0" y="0" width="96" height="26" rx="7" fill="#171436" stroke="#8b5cf6" stroke-opacity="0.52"/>
+      <text x="48" y="17" text-anchor="middle" fill="#ede9fe" font-size="11" font-weight="600" class="p2-sans">Terraform</text>
+
+      <rect x="104" y="0" width="112" height="26" rx="7" fill="#0d192e" stroke="#38bdf8" stroke-opacity="0.48"/>
+      <text x="160" y="17" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600" class="p2-sans">Parent / Child</text>
+
+      <rect x="224" y="0" width="84" height="26" rx="7" fill="#092128" stroke="#2dd4bf" stroke-opacity="0.48"/>
+      <text x="266" y="17" text-anchor="middle" fill="#ccfbf1" font-size="11" font-weight="600" class="p2-sans">lookup()</text>
+
+      <rect x="316" y="0" width="92" height="26" rx="7" fill="#0d192e" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="362" y="17" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="600" class="p2-sans">outputs.tf</text>
+
+      <rect x="416" y="0" width="84" height="26" rx="7" fill="#1e1b2e" stroke="#f59e0b" stroke-opacity="0.48"/>
+      <text x="458" y="17" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="600" class="p2-sans">No Data Blk</text>
+    </g>
+  </g>
+
+  <g transform="translate(556, 20)">
+    <rect x="0" y="0" width="458" height="185" rx="14" fill="#040912" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="16" y="21" fill="#c4b5fd" font-size="9.5" font-weight="700" class="p2-mono" letter-spacing="0.8">DYNAMIC DEPENDENCY ORCHESTRATION</text>
+    <text x="442" y="21" text-anchor="end" fill="#6ee7b7" font-size="9" font-weight="700" class="p2-mono">VIEW REPO →</text>
+
+    <!-- Parent box -->
+    <rect x="18" y="42" width="126" height="118" rx="10" fill="#171438" stroke="#8b5cf6" stroke-opacity="0.7"/>
+    <text x="81" y="68" text-anchor="middle" fill="#c4b5fd" font-size="10.5" font-weight="800" class="p2-mono">parents/</text>
+    <text x="81" y="90" text-anchor="middle" fill="#e2e8f0" font-size="9.5" class="p2-mono">main.tf</text>
+    <text x="81" y="108" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p2-mono">variable.tf</text>
+    <text x="81" y="126" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p2-mono">outputs.tf</text>
+    <text x="81" y="144" text-anchor="middle" fill="#94a3b8" font-size="9.5" class="p2-mono">provider.tf</text>
+
+    <!-- Arrows -->
+    <line x1="144" y1="68" x2="196" y2="68" stroke="#8b5cf6" stroke-width="1.8" class="p2-flow"/>
+    <line x1="144" y1="101" x2="196" y2="101" stroke="#38bdf8" stroke-width="1.8" class="p2-flow"/>
+    <line x1="144" y1="134" x2="196" y2="134" stroke="#2dd4bf" stroke-width="1.8" class="p2-flow"/>
+
+    <!-- Child Modules -->
+    <rect x="196" y="44" width="120" height="36" rx="8" fill="#091d36" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="256" y="66" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="700" class="p2-mono">RG → VNet → Sub</text>
+
+    <rect x="196" y="84" width="120" height="36" rx="8" fill="#092128" stroke="#2dd4bf" stroke-opacity="0.6"/>
+    <text x="256" y="106" text-anchor="middle" fill="#5eead4" font-size="10" font-weight="700" class="p2-mono">NSG + PIP + NIC</text>
+
+    <rect x="196" y="124" width="120" height="36" rx="8" fill="#08241e" stroke="#10b981" stroke-opacity="0.65"/>
+    <text x="256" y="146" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="700" class="p2-mono">Ubuntu 22.04 VM</text>
+
+    <!-- Arrows to Live IDs -->
+    <line x1="316" y1="101" x2="348" y2="101" stroke="#10b981" stroke-width="1.8" class="p2-flow"/>
+
+    <!-- Runtime Output -->
+    <rect x="348" y="58" width="92" height="86" rx="10" fill="#07221b" stroke="#10b981" stroke-opacity="0.65"/>
+    <text x="394" y="88" text-anchor="middle" fill="#6ee7b7" font-size="9.5" font-weight="800" class="p2-mono">IMPLICIT</text>
+    <text x="394" y="103" text-anchor="middle" fill="#6ee7b7" font-size="9.5" font-weight="800" class="p2-mono">LIVE IDs</text>
+    <text x="394" y="126" text-anchor="middle" fill="#94a3b8" font-size="8.8" class="p2-mono">depends_on</text>
+  </g>
+</svg>

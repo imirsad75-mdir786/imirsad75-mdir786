@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="225" viewBox="0 0 1040 225" fill="none">
+  <defs>
+    <linearGradient id="p3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#061922"/>
+    </linearGradient>
+    <linearGradient id="p3-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.42"/>
+    </linearGradient>
+    <pattern id="p3-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#2dd4bf" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <style>
+    .p3-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .p3-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes p3Flow { to { stroke-dashoffset: -24; } }
+    .p3-flow { stroke-dasharray: 5 7; animation: p3Flow 1.6s linear infinite; }
+  </style>
+
+  <rect width="1040" height="225" rx="18" fill="url(#p3-bg)"/>
+  <rect width="1040" height="225" rx="18" fill="url(#p3-dots)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="223.5" rx="17.25" stroke="url(#p3-border)" stroke-width="1.5"/>
+
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="108" height="24" rx="12" fill="#09292b" stroke="#2dd4bf" stroke-opacity="0.65"/>
+    <text x="54" y="16" text-anchor="middle" fill="#5eead4" font-size="10" font-weight="800" class="p3-mono">PROJECT 03</text>
+    <text x="120" y="16" fill="#64748b" font-size="11" class="p3-mono">nexops-tech-landing-zone</text>
+
+    <text x="0" y="54" fill="#f8fafc" font-size="22" font-weight="800" class="p3-sans">NexOps Tech Azure Landing Zone</text>
+
+    <text x="0" y="82" fill="#94a3b8" font-size="12.5" class="p3-sans">Dual-environment Hub-and-Spoke Azure Landing Zone (Dev &amp; Prod)</text>
+    <text x="0" y="100" fill="#94a3b8" font-size="12.5" class="p3-sans">enforcing isolated subnet boundaries, scoped Resource Groups,</text>
+    <text x="0" y="118" fill="#94a3b8" font-size="12.5" class="p3-sans">and strict tagging driven entirely by nested Terraform maps.</text>
+
+    <g transform="translate(0, 142)">
+      <rect x="0" y="0" width="96" height="26" rx="7" fill="#092128" stroke="#2dd4bf" stroke-opacity="0.52"/>
+      <text x="48" y="17" text-anchor="middle" fill="#ccfbf1" font-size="11" font-weight="600" class="p3-sans">Hub-Spoke</text>
+
+      <rect x="104" y="0" width="102" height="26" rx="7" fill="#171436" stroke="#8b5cf6" stroke-opacity="0.48"/>
+      <text x="155" y="17" text-anchor="middle" fill="#ede9fe" font-size="11" font-weight="600" class="p3-sans">Nested Maps</text>
+
+      <rect x="214" y="0" width="92" height="26" rx="7" fill="#0d192e" stroke="#38bdf8" stroke-opacity="0.48"/>
+      <text x="260" y="17" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600" class="p3-sans">Dev &amp; Prod</text>
+
+      <rect x="314" y="0" width="96" height="26" rx="7" fill="#0b231b" stroke="#10b981" stroke-opacity="0.48"/>
+      <text x="362" y="17" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="600" class="p3-sans">Governance</text>
+    </g>
+  </g>
+
+  <g transform="translate(556, 20)">
+    <rect x="0" y="0" width="458" height="185" rx="14" fill="#040912" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="16" y="21" fill="#5eead4" font-size="9.5" font-weight="700" class="p3-mono" letter-spacing="0.8">ISOLATED DEV &amp; PROD BOUNDARIES</text>
+    <text x="442" y="21" text-anchor="end" fill="#6ee7b7" font-size="9" font-weight="700" class="p3-mono">VIEW REPO →</text>
+
+    <!-- DEV Box -->
+    <rect x="18" y="42" width="194" height="122" rx="11" fill="#081c2b" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="115" y="64" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800" class="p3-mono">enviroment/dev</text>
+    <line x1="32" y1="74" x2="198" y2="74" stroke="#1e3a5f" stroke-width="1"/>
+    <rect x="32" y="84" width="166" height="28" rx="6" fill="#0c2640" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="115" y="102" text-anchor="middle" fill="#bae6fd" font-size="9.8" class="p3-mono">parents/ orchestrator</text>
+    <rect x="32" y="120" width="166" height="32" rx="6" fill="#061626" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="115" y="140" text-anchor="middle" fill="#94a3b8" font-size="9.2" class="p3-mono">RG · VNet · Sub · NSG · VM</text>
+
+    <!-- Center Sync Flow -->
+    <line x1="212" y1="103" x2="246" y2="103" stroke="#2dd4bf" stroke-width="2" class="p3-flow"/>
+
+    <!-- PROD Box -->
+    <rect x="246" y="42" width="194" height="122" rx="11" fill="#07221d" stroke="#10b981" stroke-opacity="0.65"/>
+    <text x="343" y="64" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="800" class="p3-mono">enviroment/prod</text>
+    <line x1="260" y1="74" x2="426" y2="74" stroke="#134e4a" stroke-width="1"/>
+    <rect x="260" y="84" width="166" height="28" rx="6" fill="#0a2e26" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="343" y="102" text-anchor="middle" fill="#a7f3d0" font-size="9.8" class="p3-mono">parents/ orchestrator</text>
+    <rect x="260" y="120" width="166" height="32" rx="6" fill="#051c17" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text x="343" y="140" text-anchor="middle" fill="#94a3b8" font-size="9.2" class="p3-mono">RG · VNet · Sub · NSG · VM</text>
+  </g>
+</svg>

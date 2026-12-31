@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="225" viewBox="0 0 1040 225" fill="none">
+  <defs>
+    <linearGradient id="p4-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#141326"/>
+    </linearGradient>
+    <linearGradient id="p4-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.42"/>
+    </linearGradient>
+    <pattern id="p4-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#f59e0b" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <style>
+    .p4-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .p4-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes p4Flow { to { stroke-dashoffset: -24; } }
+    .p4-flow { stroke-dasharray: 5 7; animation: p4Flow 1.7s linear infinite; }
+  </style>
+
+  <rect width="1040" height="225" rx="18" fill="url(#p4-bg)"/>
+  <rect width="1040" height="225" rx="18" fill="url(#p4-dots)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="223.5" rx="17.25" stroke="url(#p4-border)" stroke-width="1.5"/>
+
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="108" height="24" rx="12" fill="#291f0c" stroke="#f59e0b" stroke-opacity="0.62"/>
+    <text x="54" y="16" text-anchor="middle" fill="#fcd34d" font-size="10" font-weight="800" class="p4-mono">PROJECT 04</text>
+    <text x="120" y="16" fill="#64748b" font-size="11" class="p4-mono">terraform-monolithic-landing-zone</text>
+
+    <text x="0" y="54" fill="#f8fafc" font-size="22" font-weight="800" class="p4-sans">Monolithic Landing Zone + Azure Bastion</text>
+
+    <text x="0" y="82" fill="#94a3b8" font-size="12.5" class="p4-sans">Single-state Azure infrastructure built from scratch with custom</text>
+    <text x="0" y="100" fill="#94a3b8" font-size="12.5" class="p4-sans">Terraform modules, nested maps, data blocks, and an integrated</text>
+    <text x="0" y="118" fill="#94a3b8" font-size="12.5" class="p4-sans">Azure Bastion Host for secure, private VM access without public IPs.</text>
+
+    <g transform="translate(0, 142)">
+      <rect x="0" y="0" width="112" height="26" rx="7" fill="#261d0b" stroke="#f59e0b" stroke-opacity="0.52"/>
+      <text x="56" y="17" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="600" class="p4-sans">Azure Bastion</text>
+
+      <rect x="120" y="0" width="106" height="26" rx="7" fill="#0d192e" stroke="#38bdf8" stroke-opacity="0.48"/>
+      <text x="173" y="17" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="600" class="p4-sans">Single State</text>
+
+      <rect x="234" y="0" width="104" height="26" rx="7" fill="#171436" stroke="#8b5cf6" stroke-opacity="0.48"/>
+      <text x="286" y="17" text-anchor="middle" fill="#ede9fe" font-size="11" font-weight="600" class="p4-sans">Data Blocks</text>
+
+      <rect x="346" y="0" width="106" height="26" rx="7" fill="#0b231b" stroke="#10b981" stroke-opacity="0.48"/>
+      <text x="399" y="17" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="600" class="p4-sans">Private VMs</text>
+    </g>
+  </g>
+
+  <g transform="translate(556, 20)">
+    <rect x="0" y="0" width="458" height="185" rx="14" fill="#040912" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="16" y="21" fill="#fcd34d" font-size="9.5" font-weight="700" class="p4-mono" letter-spacing="0.8">SECURE BASTION ACCESS FLOW</text>
+    <text x="442" y="21" text-anchor="end" fill="#6ee7b7" font-size="9" font-weight="700" class="p4-mono">VIEW REPO →</text>
+
+    <!-- Engineer / Browser -->
+    <rect x="18" y="68" width="90" height="60" rx="10" fill="#1b1829" stroke="#94a3b8" stroke-opacity="0.55"/>
+    <text x="63" y="94" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="800" class="p4-mono">PUBLIC IP</text>
+    <text x="63" y="111" text-anchor="middle" fill="#94a3b8" font-size="9" class="p4-mono">TLS / 443</text>
+
+    <line x1="108" y1="98" x2="152" y2="98" stroke="#f59e0b" stroke-width="2" class="p4-flow"/>
+
+    <!-- Bastion Host -->
+    <rect x="152" y="54" width="128" height="88" rx="11" fill="#261c0b" stroke="#f59e0b" stroke-opacity="0.78"/>
+    <text x="216" y="84" text-anchor="middle" fill="#fcd34d" font-size="10.5" font-weight="800" class="p4-mono">AZURE</text>
+    <text x="216" y="100" text-anchor="middle" fill="#fcd34d" font-size="10.5" font-weight="800" class="p4-mono">BASTION</text>
+    <text x="216" y="122" text-anchor="middle" fill="#cbd5e1" font-size="9" class="p4-mono">No VM Public IP</text>
+
+    <line x1="280" y1="98" x2="324" y2="98" stroke="#10b981" stroke-width="2" class="p4-flow"/>
+
+    <!-- Private VNet Box -->
+    <rect x="324" y="42" width="116" height="114" rx="11" fill="#081c2b" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="382" y="64" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="800" class="p4-mono">PRIVATE VNET</text>
+    <rect x="336" y="76" width="92" height="32" rx="6" fill="#07221b" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="382" y="96" text-anchor="middle" fill="#a7f3d0" font-size="9.5" font-weight="700" class="p4-mono">Target VM</text>
+    <rect x="336" y="116" width="92" height="28" rx="6" fill="#0c2038" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="382" y="134" text-anchor="middle" fill="#bae6fd" font-size="9" class="p4-mono">Subnets · RG</text>
+
+    <text x="229" y="170" text-anchor="middle" fill="#64748b" font-size="9.5" class="p4-mono">Single terraform.tfstate managing full network &amp; security</text>
+  </g>
+</svg>
